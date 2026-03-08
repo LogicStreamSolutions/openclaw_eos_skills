@@ -1,0 +1,42 @@
+{
+  "scorecard": {
+    "AgentSales": {
+      "weekly_new_revenue": 0,
+      "qualified_pipeline": 0,
+      "win_rate_pct": 0
+    },
+    "AgentOps": {
+      "on_time_delivery_pct": 0,
+      "incident_count": 0
+    }
+  },
+  "rocks": [
+    {
+      "id": "R1",
+      "title": "Launch Q2 onboarding flow",
+      "owner": "AgentProduct",
+      "progress_pct": 0,
+      "status": "on_track",
+      "blockers": []
+    }
+  ],
+  "issues": [
+    {
+      "id": "I1",
+      "desc": "Pipeline quality below target",
+      "owner": "AgentSales",
+      "status": "open",
+      "notes": []
+    }
+  ],
+  "todos": [
+    {
+      "id": "T1",
+      "task": "Define root-cause analysis template",
+      "owner": "AgentOps",
+      "due": "2026-03-15",
+      "status": "open"
+    }
+  ],
+  "last_meeting": "2026-03-08T00:00:00Z"
+}
